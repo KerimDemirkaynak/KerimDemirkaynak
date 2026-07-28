@@ -23,19 +23,18 @@
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
-
 <p align="left">
 <a href="https://www.w3.org/html/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40"/></a>
 <a href="https://www.w3schools.com/css/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40"/></a>
-<a href="https://www.php.net/" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/></a>
-<a href="https://www.python.org" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python" width="40" height="40"/></a>
 <a href="https://developer.mozilla.org/docs/Web/JavaScript" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40"/></a>
+<a href="https://www.python.org" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg" alt="Python" width="40" height="40"/></a>
+<a href="https://www.php.net" target="_blank"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40"/></a>
 <a href="https://www.adobe.com/products/photoshop.html" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/a/af/Adobe_Photoshop_CC_icon.svg" alt="Photoshop" width="40" height="40"/></a>
 <a href="https://git-scm.com" target="_blank"><img src="https://git-scm.com/images/logos/downloads/Git-Icon-1788C.png" alt="Git" width="40" height="40"/></a>
 <a href="https://antigravity.google/" target="_blank"><img src="https://antigravity.google/assets/image/brand/antigravity-icon__full-color.png" alt="Antigravity" width="40" height="40"/></a>
 <a href="https://www.deepseek.com/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/b/ba/Deepseek-logo-icon.svg" alt="DeepSeek" width="40" height="40"/></a>
-<a href="https://claude.ai/" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/5/58/Claude-ai-icon.svg" alt="Claude" width="40" height="40"/></a>
-<a href="https://chatgpt.com/" target="_blank"><img src="https://github.com/user-attachments/assets/737e2cb5-39cd-422a-a43c-2a3ecbee5353" alt="ChatGPT" width="40" height="40"/></a>
+<a href="https://claude.ai" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/5/58/Claude-ai-icon.svg" alt="Claude" width="40" height="40"/></a>
+<a href="https://chatgpt.com" target="_blank"><img src="https://github.com/user-attachments/assets/737e2cb5-39cd-422a-a43c-2a3ecbee5353" alt="ChatGPT" width="40" height="40"/></a>
 <a href="https://gemini.google.com/" target="_blank"><img src="https://github.com/user-attachments/assets/b4343dc9-1f75-41ce-9d9d-23b390a9fe2d" alt="Gemini" width="40" height="40"/></a>
 </p>
 
