@@ -4,8 +4,6 @@
 <p align="center">
   <img alt="Profile Visits" src="https://komarev.com/ghpvc/?username=kerimdemirkaynak&label=Profile%20Visits&color=cba6f7&abbreviated=true&style=flat-square&labelColor=313244&logo=github&logoColor=cdd6f4" />
 
-  <img alt="Followers" src="https://img.shields.io/github/followers/kerimdemirkaynak?label=Followers&style=flat-square&labelColor=313244&color=f9e2af&logo=github&logoColor=cdd6f4" />
-
   <img alt="Stars" src="https://img.shields.io/github/stars/kerimdemirkaynak?affiliations=OWNER&style=flat-square&label=Stars&labelColor=313244&color=89b4fa&logo=github&logoColor=cdd6f4" />
 </p>
 <p align="center">
