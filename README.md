@@ -2,11 +2,11 @@
 <h3 align="center">A passionate developer from Turkey</h3>
 
 <p align="center">
-<a href="https://github.com/kerimdemirkaynak"><img alt="Profile Visits" src="https://komarev.com/ghpvc/?username=kerimdemirkaynak&label=Profile%20Visits&color=cba6f7&abbreviated=true&style=flat-square&labelColor=313244&logo=github&logoColor=cdd6f4" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/kerimdemirkaynak?tab=repositories"><img alt="Stars" src="https://img.shields.io/github/stars/kerimdemirkaynak?affiliations=OWNER&style=flat-square&label=Stars&labelColor=313244&color=89b4fa&logo=github&logoColor=cdd6f4" /></a>
+<a href="https://kerim.qzz.io/link"><img alt="Profile Visits" src="https://komarev.com/ghpvc/?username=kerimdemirkaynak&label=Profile%20Visits&color=cba6f7&abbreviated=true&style=flat-square&labelColor=313244&logo=github&logoColor=cdd6f4" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/kerimdemirkaynak?tab=repositories"><img alt="Stars" src="https://img.shields.io/github/stars/kerimdemirkaynak?affiliations=OWNER&style=flat-square&label=Stars&labelColor=313244&color=89b4fa&logo=github&logoColor=cdd6f4" /></a>
 </p>
 
 <p align="center">
-<a href="https://github.com/kerimdemirkaynak?tab=repositories"><img alt="Open Source" src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4%EF%B8%8F-f2cdcd?style=flat-square&labelColor=313244&logo=opensourceinitiative&logoColor=cba6f7" /></a>
+<a href="https://opensource.org"><img alt="Open Source" src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4%EF%B8%8F-f2cdcd?style=flat-square&labelColor=313244&logo=opensourceinitiative&logoColor=cba6f7" /></a>
 </p>
 
 <h3 align="left">Connect with me:</h3>
