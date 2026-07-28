@@ -1,6 +1,17 @@
 <h1 align="center">Hi 👋, I'm Kerim Demirkaynak</h1>
 <h3 align="center">A passionate developer from Turkey</h3>
 
+<p align="center">
+  <img alt="Profile Visits" src="https://komarev.com/ghpvc/?username=kerimdemirkaynak&label=Profile%20Visits&color=cba6f7&abbreviated=true&style=flat-square&labelColor=313244&logo=github&logoColor=cdd6f4" />
+
+  <img alt="Followers" src="https://img.shields.io/github/followers/kerimdemirkaynak?label=Followers&style=flat-square&labelColor=313244&color=f9e2af&logo=github&logoColor=cdd6f4" />
+
+  <img alt="Stars" src="https://img.shields.io/github/stars/kerimdemirkaynak?affiliations=OWNER&style=flat-square&label=Stars&labelColor=313244&color=89b4fa&logo=github&logoColor=cdd6f4" />
+</p>
+<p align="center">
+  <img alt="Open Source" src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4%EF%B8%8F-f2cdcd?style=flat-square&labelColor=313244&logo=opensourceinitiative&logoColor=cba6f7" />
+</p>
+
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://instagram.com/kerimdemirkaynak" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="instagram" height="30" width="30" style="margin-right:10px;"/></a>
@@ -32,3 +43,5 @@
 <p><img align="left" src="https://github-readme-stats.shion.dev/api/top-langs?username=kerimdemirkaynak&show_icons=true&locale=en&layout=compact&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&hide_border=true" alt="kerimdemirkaynak" /></p>
 
 <p>&nbsp;<img align="center" src="https://github-readme-stats.shion.dev/api?username=kerimdemirkaynak&show_icons=true&locale=en&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&hide_border=true" alt="kerimdemirkaynak" /></p>
+
+[![Leinad4Mind Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=kerimdemirkaynak&bg_color=1e1e2e&border_color=313244&color=cdd6f4&title_color=cba6f7&line=89b4fa&point=fab387&area=true&area_color=89b4fa)](https://github.com/ashutosh00710/github-readme-activity-graph)
