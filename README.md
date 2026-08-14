@@ -1,5 +1,10 @@
+<table>
+<tr>
+<td width="50%" valign="top">
+
 <h1 align="center">Hi 👋, I'm Kerim Demirkaynak</h1>
 <h3 align="center">A passionate developer from Turkey</h3>
+</p>
 
 <p align="center">
 <a href="https://kerim.qzz.io/link"><img alt="Profile Visits" src="https://komarev.com/ghpvc/?username=kerimdemirkaynak&label=Profile%20Visits&color=cba6f7&abbreviated=true&style=flat-square&labelColor=313244&logo=github&logoColor=cdd6f4" /></a>&nbsp;&nbsp;&nbsp;<a href="https://github.com/kerimdemirkaynak?tab=repositories"><img alt="Stars" src="https://img.shields.io/github/stars/kerimdemirkaynak?affiliations=OWNER&style=flat-square&label=Stars&labelColor=313244&color=89b4fa&logo=github&logoColor=cdd6f4" /></a>
@@ -8,6 +13,8 @@
 <p align="center">
 <a href="https://opensource.org"><img alt="Open Source" src="https://img.shields.io/badge/Open%20Source-%E2%9D%A4%EF%B8%8F-f2cdcd?style=flat-square&labelColor=313244&logo=opensourceinitiative&logoColor=cba6f7" /></a>
 </p>
+
+<hr>
 
 <h3 align="left">Connect with me:</h3>
 
@@ -21,6 +28,8 @@
 <a href="https://tr.wikipedia.org/wiki/Kullan%C4%B1c%C4%B1:Kerim_Demirkaynak" target="_blank"><img src="https://upload.wikimedia.org/wikipedia/commons/8/80/Wikipedia-logo-v2.svg" alt="Wikipedia" height="30" width="30"/></a>
 <a href="https://youtube.com/@KerimDemirkaynak?sub_confirmation=1" target="_blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/youtube.svg" alt="YouTube" height="30" width="30"/></a>
 </p>
+
+<hr>
 
 <h3 align="left">Languages and Tools:</h3>
 <p align="left">
@@ -38,22 +47,32 @@
 <a href="https://gemini.google.com/" target="_blank"><img src="https://github.com/user-attachments/assets/b4343dc9-1f75-41ce-9d9d-23b390a9fe2d" alt="Gemini" width="40" height="40"/></a>
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.shion.dev/api/top-langs?username=kerimdemirkaynak&show_icons=true&locale=en&layout=compact&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&hide_border=true" width="400" alt="Top Languages"/>
+</td>
+
+<td width="50%" valign="top">
+
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api/top-langs?username=kerimdemirkaynak&show_icons=true&locale=en&layout=compact&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&hide_border=true" width="100%" alt="Top Languages"/>
 </p>
 
-<p align="left">
-  <img src="https://github-readme-stats.shion.dev/api?username=kerimdemirkaynak&show_icons=true&locale=en&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&hide_border=true" width="400" alt="GitHub Stats"/>
+<p align="center">
+  <img src="https://github-readme-stats.shion.dev/api?username=kerimdemirkaynak&show_icons=true&locale=en&title_color=61dafb&text_color=ffffff&icon_color=61dafb&bg_color=20232a&hide_border=true" width="100%" alt="GitHub Stats"/>
 </p>
 
-<p align="left">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=kerimdemirkaynak&theme=catppuccin-mocha&hide_border=false&background=20232a&stroke=313244&ring=fab387&fire=fab387&currStreakNum=cdd6f4&sideNums=cdd6f4&currStreakLabel=cba6f7&sideLabels=bac2de&dates=9399b2" width="400" alt="GitHub Streak"/>
-  </a>
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=kerimdemirkaynak&theme=catppuccin-mocha&hide_border=false&background=20232a&stroke=313244&ring=fab387&fire=fab387&currStreakNum=cdd6f4&sideNums=cdd6f4&currStreakLabel=cba6f7&sideLabels=bac2de&dates=9399b2" width="100%" alt="GitHub Streak"/>
 </p>
 
-<p align="left">
-  <a href="https://github.com/ashutosh00710/github-readme-activity-graph">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=kerimdemirkaynak&bg_color=20232a&border_color=313244&color=cdd6f4&title_color=cba6f7&line=89b4fa&point=fab387&area=true&area_color=89b4fa" width="400" alt="Activity Graph"/>
-  </a>
+</td>
+</tr>
+
+<tr>
+<td colspan="2">
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=kerimdemirkaynak&bg_color=20232a&border_color=313244&color=cdd6f4&title_color=cba6f7&line=89b4fa&point=fab387&area=true&area_color=89b4fa" width="100%" alt="Activity Graph"/>
 </p>
+
+</td>
+</tr>
+</table>
